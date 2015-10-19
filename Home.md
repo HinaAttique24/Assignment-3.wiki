@@ -67,3 +67,12 @@ Data in an RDBMS resides in multiple tables, which are linked to each other thro
  3. Most of the administration is depends upon scripting like bash,perl e.t.c., in linux environment.
 
  4. Backups is the drawback in nosql(considering mongodb) like incremental,differential e.t.c.,
+
+##  SQL VS NOSQL
+
+1. SQL databases are primarily called as Relational Databases (RDBMS); whereas NoSQL database are primarily called as non-relational or distributed database.
+
+2. SQL databases emphasizes on ACID properties ( Atomicity, Consistency, Isolation and Durability) whereas the NoSQL database follows the Brewers CAP theorem ( Consistency, Availability and Partition tolerance )
+
+3. In relational databases data is accessed by the use of queries and given a proper result.
+Whereas in Non-relational databases results are given in the form of reports etc.
